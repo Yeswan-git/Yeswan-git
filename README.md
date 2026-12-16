@@ -1,4 +1,4 @@
-<h1 align="center">Hey, I'm Yeswan S <img src="./Waving_Spider-Man_GIF.gif" width="35" alt="Waving Spider-Man" /></h1>
+<h1 align="center">Hey, I'm Yeswan S 
 
 <p align="center">
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=B.E.+CSE+'29+%40+SREC%2C+Coimbatore;Building+Cosmic+Island+for+COSMIC+DE;Rust+%E2%80%A2+Python+%E2%80%A2+DSA+%E2%80%A2+AI%2FML;Aiming+for+FAANG" alt="Typing SVG" /></a>
