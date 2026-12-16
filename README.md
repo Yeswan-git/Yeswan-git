@@ -12,7 +12,7 @@
 
 - 🎓 Second-year **B.E. Computer Science** student at Sri Ramakrishna Engineering College (SREC), Coimbatore — Class of 2029
 - 🦀 Building **Cosmic Island**, a Dynamic Island-style applet for the COSMIC desktop, written purely in Rust
-- 💻 Grinding **DSA** on LeetCode and GeeksforGeeks — 250+ problems and counting
+- 💻 Grinding **DSA** on LeetCode and GeeksforGeeks — 350+ problems and counting
 - 🤖 Exploring **AI/ML** and data engineering (currently learning Snowflake)
 - 🎯 Working towards software engineering / AI-ML roles at FAANG
 
